@@ -1,0 +1,12 @@
+# No code in this repo -- documentation only
+# OS
+.DS_Store
+._*
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
